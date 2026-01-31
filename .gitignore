@@ -1,0 +1,22 @@
+# Dependency directories
+node_modules/
+
+# Production build
+dist/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Environment variables
+# .env is intentionally tracked as per request.
+# Ignore other local env files.
+.env.local
+
+# Misc
+.DS_Store
